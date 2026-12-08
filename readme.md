@@ -69,6 +69,7 @@ Entries marked *sim-only* have not been validated on hardware.
 - [microduck_os](https://github.com/pollen-robotics/microduck_yocto) - The robot's operating system: a Yocto image for the RK3566 that boots straight into the daemons and updates itself with signed A/B bundles that roll back when a new slot does not come up healthy. It boots, updates and rolls back on a Radxa Zero 3W stand-in, and is in bring-up on the first custom board.
 - [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) - RL training environments on mjlab (MuJoCo Warp) with PPO, BAM actuator models, backlash simulation and domain randomization. Needs a CUDA GPU.
 - [pollen-robotics/microduck-gst-plugins](https://github.com/pollen-robotics/microduck-gst-plugins) - Prebuilt aarch64 GStreamer plugins (Rockchip MPP encoders, gst-plugins-rs WebRTC) used by the on-robot media daemon.
+- [microduck-companion](https://github.com/pollen-robotics/microduck-companion) - Official menu-bar (macOS) and system-tray (Linux) app that shows what your duck reports about itself and puts the common `duckctl` commands one click away, installed with one command and carrying its own `duckctl`.
 
 ### Spaces
 
@@ -187,7 +188,7 @@ All from the `pollen-robotics/microduck` repository.
 
 ### Experiments and Tricks
 
-- [MicroDuck Playground](https://github.com/Vottivott/microduck-playground) - Independent continuation of `microduck_rl` collecting reproducible experiments, policy demonstrations and printable hardware add-ons, rebased on a pinned upstream commit.
+- [MicroDuck Playground](https://github.com/Vottivott/microduck-playground) - Independent continuation of `microduck_rl` collecting reproducible experiments, policy demonstrations and printable hardware add-ons, rebased on a pinned upstream commit, with a [website](https://microduckplayground.com) showing the skills it learned.
 - [microduck-rl-lab](https://github.com/AlexandreEDMOND/microduck-rl-lab) - Retrains five official skills and composes them into one automatic MuJoCo obstacle course. *Sim-only.*
 - [Microduck RL Ball Follow](https://github.com/yangyihai/Microduck_RL_Ball_Follow) - MuJoCo Warp training repo adding a target-following task, a command-block contract layer and a drag-the-ball demo. *Sim-only.*
 - [microduck-locomotion-diagnosis](https://github.com/Qi-hub-dot/microduck-locomotion-diagnosis) - Reproduces upstream [issue #46](https://github.com/pollen-robotics/microduck_rl/issues/46), where the walking task converges to standing still, and traces it to three reward and metric flaws. Gating the reward on achieved motion and reweighting lateral error took `error_vel_xy` from 0.43 to 0.21. Also notes how to run the CUDA-only stack on Windows. In Chinese. *Sim-only.*
@@ -213,6 +214,7 @@ All from the `pollen-robotics/microduck` repository.
 - [Microduck Happy Dance](https://github.com/skyrylova/microduck-happy-dance) - Small standalone script that sways a standing duck's body left and right three times with the feet planted, then returns to neutral. Tested in simulation, not on hardware, and says so. MIT. *Sim-only.*
 - [learning to webster](https://github.com/lx9182/microduck_rl_parkour) - A one-step webster, a front somersault from one leg that lands on both feet and holds the stand, trained in mjlab with a reverse curriculum, with the reward-design dead ends written up. Apache-2.0. *Sim-only.*
 - [MicroDuck Choreography](https://github.com/codeExploreHub/microduck-choreography) - A 32-second dance to Ode to Joy in one MuJoCo run, four phrases at 120 BPM driven by a beat clock, joint targets and posture feedback, with the accompaniment synthesised locally from the notes. Apache-2.0, in Chinese. *Sim-only.*
+- [Microduck RL (Aron0709)](https://github.com/Aron0709/microduck-rl) - A PPO walk trained on a laptop CPU in 2.6 hours that tracks velocity commands while doing head show motions, survives moderate pushes, copes with uneven floors and gets up after a fall, with before-and-after push comparisons. MIT. *Sim-only.*
 
 ## Policies and Skills
 
@@ -335,6 +337,8 @@ Ways for LLM agents and scripts to drive a duck.
 - [microduck-mijia-control](https://github.com/GVNman/microduck-mijia-control) - Chinese voice control of Mi Home devices from the duck's Radxa board, so it can turn on lights and close curtains, plus a proxy setup to keep it online. MIT, in Chinese and English.
 - [MicroDuck Dialogue](https://github.com/Ngalalalekhaaa/microduck-dialogue) - Chinese dialogue and task planning with a fine-tuned Qwen3.5-2B planner driving the existing walking, posture and kicking controllers in MuJoCo, with a chat window. Plans were fully correct in 268 of 310 development cases, not a blind test, and 11 of 11 finite goals passed in simulation. Apache-2.0. *Sim-only.*
 - [Stage Companion Robot](https://github.com/charles-cs-yan/microduck) - Voice-driven routine for a live show: the duck hears a few English phrases, follows the host by an ArUco marker, dances and walks home, with recognition and control running on the duck itself, built for an HD-1910 build. Its author says several parts have only run in simulation so far. Apache-2.0.
+- [Microduck UFAD Inspection](https://github.com/hyunjoonkang/microduck-ufad-inspection) - Proof of concept for inspecting beneath data-centre raised floors: Nav2 plans each leg, a Pollen walking policy follows it, and RGB images assess wall penetrations, using simulator ground-truth pose. AGPL-3.0. *Sim-only.*
+- [Microduck agent (Qwen3-4B LoRA)](https://huggingface.co/vitrobot/microduck-agent-qwen3-4b) - Competition entry fine-tuning Qwen3-4B to drive the duck in a MuJoCo arena with one high-level tool call a turn, with [trajectory](https://huggingface.co/datasets/vitrobot/microduck-trajectories) data and a [write-up](https://huggingface.co/spaces/vitrobot/microduck-agent-writeup). It reports 12 percent task success on held-out missions, up from 6. Apache-2.0. *Sim-only.*
 
 ## Community Hubs and Registries
 
@@ -460,6 +464,7 @@ The hardware is not open source (no BOM, CAD or PCB files), but the MJCF and STL
 - [microduck-software (HD-1910)](https://github.com/harrysungit/microduck-software) - The software side of the fanhao375 HD-1910 replica: [extra training tasks](https://github.com/harrysungit/microduck-rl) for those servos and ROCm GPUs, a runtime fork with fixes, IMU compatibility and the Studio web console. Apache-2.0, in English and Chinese.
 - [microduck-sim2real (chaowang111)](https://github.com/chaowang111/microduck-sim2real) - The software side of an HD-1910 replica: walking, get-up and a new single-leg balance skill trained in mjlab and run on the Radxa board, the sim-to-real debugging written up, and an LLM voice agent driving it through tool calls, with phone videos of the real duck. MIT, in Chinese with an English summary.
 - [hello-microduck](https://github.com/heranhe/hello-microduck) - Step-by-step [build tutorial](https://hello-microduck.pages.dev) for the Feetech HD-1910 version with a photo at every step, from buying parts and printing to wiring, flashing and a seven-step calibration wizard that runs against the real duck over SSH or with demo data. Unofficial. Apache-2.0, in Chinese.
+- [Microduck no Brasil](https://github.com/redrede/microduck) - Guide to building the open HD-1910 replica cheaply from Brazil, with a shopping list at real local prices, about R$ 3,100 to get it walking, sliced print projects for a Creality K1 Max and a Portuguese assembly manual. CC BY-NC-SA 4.0, in Portuguese.
 
 ### Reconstructions, CAD and Printable Parts
 
@@ -475,6 +480,7 @@ The hardware is not open source (no BOM, CAD or PCB files), but the MJCF and STL
 - [MicroDuck BoBoRedesign](https://github.com/AiBoBoMaker/MicroDuck-BoBoRedesign) - Every part redesigned for FDM and SLA printing rather than injection moulding while keeping the original look, with PCB files and a path toward cheaper domestic servos. The printed designs carry the same non-commercial licence as the original models. In Chinese and English.
 - [microduck-jetson-mount](https://github.com/adammong/microduck-jetson-mount) - External mount carrying a Jetson Orin Nano and a 4S battery, as parametric CAD and printable parts with MuJoCo models of the loaded robot. The unchanged official walk carries the load in simulation; nothing is shown on hardware yet. The mount design itself carries no licence. *Sim-only.*
 - [MicroDuck-Replica (deanxizian)](https://github.com/deanxizian/MicroDuck-Replica) - Refined HD-1910 print set based on the original and the kissqy build, with reworked neck, leg and head fits, room for a moving beak, a full assembly model, board references and a parts list. Licensed path by path, with non-commercial upstream terms kept. In Chinese.
+- [MicroDuck-FT description](https://github.com/glsyg666-wq/microduck-ft-description) - Parametric SolidWorks 2025 rebuild of the HD-1910 version, a curved zero-pose calibration cradle, and a checked ROS URDF description package exported from the assembly. CC BY-NC-SA 4.0, in Chinese.
 
 ### Boards and Sensors
 
