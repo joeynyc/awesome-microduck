@@ -424,6 +424,15 @@
       "source": "https://huggingface.co/GinDuck/microduck-trick-pack",
       "description": "Five tricks in one policy, each started by a short command pulse, with the duck standing up again after every one: plumps with legs up, a forward roll, left and right kicks and a deep bow. Apache-2.0. Sim-only.",
       "artifact_mode": "probe-provider"
+    },
+    {
+      "id": "huggingface:SilentMrE/microduck-universal-duckmotion",
+      "name": "Universal DuckMotion",
+      "provider": "huggingface",
+      "repo_id": "SilentMrE/microduck-universal-duckmotion",
+      "source": "https://huggingface.co/SilentMrE/microduck-universal-duckmotion",
+      "description": "Motion-tracking policies trained on thousands of clips, including a 15-output version that also drives the beak, with zero-shot results on 85 unseen clips in MuJoCo with the BAM servo model, a showcase Space and a policy-switching brain. Apache-2.0. Sim-only.",
+      "artifact_mode": "probe-provider"
     }
   ]
 }
