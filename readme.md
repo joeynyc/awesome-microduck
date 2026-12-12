@@ -348,7 +348,7 @@ Ways for LLM agents and scripts to drive a duck.
 
 - [MicroduckHub](https://microduckhub.com) - Community policy browser listing the shipped behaviors and Hub retrains, with one-click deploy planned for when upstream's model channel ships.
 - [uDuck Registry](https://uduck-registry.pages.dev) - Independent catalog of community policy descriptors with contract specs and verification status.
-- [DuckSpace](https://duckspace.org) - Catalog of community ONNX skills for the duck and similar bipeds on several servo types, with a 3D MuJoCo apartment to try them in the browser. [Source](https://github.com/aminadav-ai/duckspace), Apache-2.0.
+- [DuckSpace](https://duckspace.org) - Catalog of community ONNX skills for the duck and similar bipeds on several servo types, with a 3D MuJoCo apartment to try them in the browser. [Source](https://github.com/aminadav-ai/duckspace), Apache-2.0, though its repository also bundles policies credited to [kissqy](https://github.com/kissqy/Microduck-kissqy), whose self-trained policies are for personal, non-commercial use only; check each policy's own licence before reuse.
 
 ## Apps and Ports
 
