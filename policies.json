@@ -395,7 +395,7 @@
       "provider": "github",
       "repo_id": "thejerrycheng/microduck_replication_feetech",
       "source": "https://github.com/thejerrycheng/microduck_replication_feetech",
-      "description": "Three policies for kissqy-style builds on Feetech HD-1910 servos, trained with Isaac Lab 3.0 and Newton on a BAM model of that servo, keeping the official 61-in, 14-out layout so they load with robotctl policy load. Its readme shows training clips, not hardware runs. MIT. Sim-only.",
+      "description": "Seven policies for a Feetech HD-1910 replica, trained with Isaac Lab 3.0 and Newton, with a driving app and an on-robot runtime. The first build stands, sits, gets back up and flips on real servos, and a write-up measures how the duck differs from its training model; walking, running and jumping are reported in simulation. MIT.",
       "artifact_mode": "source-only"
     },
     {
