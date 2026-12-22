@@ -350,7 +350,7 @@
       "provider": "huggingface",
       "repo_id": "apirrone/microduck-footsteps",
       "source": "https://huggingface.co/apirrone/microduck-footsteps",
-      "description": "Walking on placed footsteps: a footstep-tracking policy, the one tested on the robot, and a FootstepNet planner retrained for the duck's feet that plans one step at a time around an obstacle. The runtime's footsteps branch fetches both when footstep control is switched on; in simulation it lands 5 to 7 mm from its targets. Apache-2.0.",
+      "description": "Walking on placed footsteps: a footstep-tracking policy, the one tested on the robot, and a FootstepNet planner retrained for the duck's feet that plans one step at a time around an obstacle. The runtime's footsteps branch fetches both when footstep control is switched on; in simulation it lands 5 to 7 mm from its targets. Pollen's version 2 drives the beak too. Apache-2.0.",
       "artifact_mode": "probe-provider"
     },
     {
@@ -413,7 +413,7 @@
       "provider": "huggingface",
       "repo_id": "HannesVonEssen/microduck-backwards-scoot",
       "source": "https://huggingface.co/HannesVonEssen/microduck-backwards-scoot",
-      "description": "A seated duck scoots backward on its seat to dock into the MicroDock charging dock. Trained in MuJoCo; its preview video shows it on a real duck, tested by Antoine Pirrone of Pollen. Apache-2.0.",
+      "description": "A seated duck scoots backward on its seat to dock into the MicroDock charging dock. Trained in MuJoCo; its preview video shows it on a real duck, tested by Antoine Pirrone of Pollen. Its companion undock scoots back out against the magnet, also shown on a real duck. Apache-2.0.",
       "artifact_mode": "probe-provider"
     },
     {
@@ -431,7 +431,7 @@
       "provider": "huggingface",
       "repo_id": "SilentMrE/microduck-universal-duckmotion",
       "source": "https://huggingface.co/SilentMrE/microduck-universal-duckmotion",
-      "description": "Motion-tracking policies trained on thousands of clips, including a 15-output version that also drives the beak, with zero-shot results on 85 unseen clips in MuJoCo with the BAM servo model, a showcase Space and a policy-switching brain. Apache-2.0. Sim-only.",
+      "description": "Motion-tracking policies trained on thousands of clips, including a 15-output version that also drives the beak, with zero-shot results on 85 unseen clips in MuJoCo with the BAM servo model, a showcase Space and a policy-switching brain. Code Apache-2.0, weights now CC BY-NC 4.0. Sim-only.",
       "artifact_mode": "probe-provider"
     }
   ]
