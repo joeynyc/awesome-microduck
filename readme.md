@@ -230,6 +230,7 @@ All from the `pollen-robotics/microduck` repository.
 - [Microduck dance (Fortnite)](https://github.com/sohamd22/microduck-dance) - Five Fortnite dances performed under real physics rather than animated, keeping balance with the robot's own weight and motors, plus instructions for adding your own. MIT. *Sim-only.*
 - [Microduck on a unicycle](https://huggingface.co/spaces/bluepanda/microduck-unicycle) - Drive a duck that pedals an unpowered-wheel unicycle while holding a balancing beam in its beak, balancing only with its head, neck and legs, or watch it cross a [high wire](https://huggingface.co/bluepanda/microduck-unicycle-highwire). CC BY-NC-SA 4.0. *Sim-only.*
 - [microduck-joint-health](https://github.com/Abyybeast/microduck-joint-health) - Condition monitoring for the fifteen servos: names the joint in trouble, says why and estimates the time before it overheats. Its author says the thermal values are assumptions and the main detector still fails its own false-alarm test. Apache-2.0. *Sim-only.*
+- [SkiLab](https://github.com/ganatrask/SkiLab) - Teaches the duck to ski in Isaac Lab and Newton with a custom ski-snow contact model: straight runs, steering, and slalom by head camera. Microduck is the included and tested robot; other legged robots can be added. No checkpoints included. BSD-3-Clause. *Sim-only.*
 
 ## Policies and Skills
 
