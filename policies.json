@@ -433,6 +433,15 @@
       "source": "https://huggingface.co/SilentMrE/microduck-universal-duckmotion",
       "description": "Motion-tracking policies trained on thousands of clips, including a 15-output version that also drives the beak, with zero-shot results on 85 unseen clips in MuJoCo with the BAM servo model, a showcase Space and a policy-switching brain. Code Apache-2.0, weights now CC BY-NC 4.0. Sim-only.",
       "artifact_mode": "probe-provider"
+    },
+    {
+      "id": "github:alexrudloff/microduck",
+      "name": "One-leg hopping",
+      "provider": "github",
+      "repo_id": "alexrudloff/microduck",
+      "source": "https://github.com/alexrudloff/microduck",
+      "description": "Experimental left and right hops that launch from and land on the same foot, each with its own training and export commands, in a fork of microduckrl. Apache-2.0. Sim-only.",
+      "artifact_mode": "source-only"
     }
   ]
 }
